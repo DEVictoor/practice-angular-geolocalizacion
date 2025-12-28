@@ -1,0 +1,17 @@
+// Selector del componente anfitrión
+:host {
+  display: block;
+  height: 100vh; // Ocupar toda la pantalla vertical
+  width: 100%;
+}
+
+.map-container {
+  height: 100%; // Heredar el 100% del host
+  width: 100%;
+
+  #map {
+    height: 100%; // Heredar el 100% del container
+    width: 100%;
+    background: #e0e0e0; // Color de fondo por si el mapa tarda en cargar
+  }
+}

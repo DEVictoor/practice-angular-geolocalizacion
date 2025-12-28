@@ -1,0 +1,15 @@
+.car-body {
+    transition: transform 1s linear;
+    transform-origin: center center;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.smooth-moving-marker {
+    /* Leaflet usa 'transform: translate3d(...)' para mover el marcador.
+       Al poner transition aquí, el cambio de posición se interpola. */
+    transition: transform 1s linear;
+}
